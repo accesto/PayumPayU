@@ -3,6 +3,7 @@
     "license": "proprietary",
     "type": "library",
     "description": "PayU gateway for payum",
+    "abandoned": "answear/payum-pay-u",
     "autoload": {
         "psr-0": { "Accesto\\Component\\Payum\\PayU": "" }
     },

@@ -1,3 +1,5 @@
+> **This package is abandoned.** Use [answear/payum-pay-u](https://github.com/answear/PayumPayU) instead, see the [migration notes](../../README.md#migration).
+
 ## Instalation
 add to your composer.json
 ```json
